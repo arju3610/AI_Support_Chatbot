@@ -78,6 +78,18 @@ http://localhost:8501
 
 ---
 
+## Deploy on Render
+
+1. Push this project to a GitHub repository.
+2. In Render, select **New +** -> **Blueprint** and choose the repository.
+3. Render will use `render.yaml` to create the web service.
+4. Add your Google Gemini API key as the `GOOGLE_API_KEY` environment variable when prompted.
+5. Deploy the service and open the generated `onrender.com` URL.
+
+`COMPANY_NAME` and `SUPPORT_EMAIL` can also be changed in the Render environment settings.
+
+---
+
 ## 🤖 How It Works
 1. User enters a message.
 2. System + user prompt sent to Gemini API.
