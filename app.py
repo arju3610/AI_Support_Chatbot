@@ -123,7 +123,7 @@ with st.sidebar:
         with st.spinner("Getting assistance..."):
             full_prompt = f"{SYSTEM_PROMPT}\n\nCustomer: {prompt}"
             response = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model="gemini-3.8-flash",
                 contents=full_prompt,
             )
             st.session_state.chat_history.append(
@@ -213,7 +213,7 @@ if user_input:
 
             try:
                 response = client.models.generate_content(
-                    model="gemini-2.5-flash",
+                    model="gemini-3.8-flash",
                     contents=conversation_context,
                 )
                 response_text = response.text
